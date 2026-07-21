@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Color Palette */
+  --bg-color: #0d0f12;          /* Deep Charcoal / Near Black */
+  --text-main: #f4f4f5;         /* Off-white */
+  --text-muted: #a1a1aa;
+  
+  --accent-primary: #3b82f6;    /* Electric Blue */
+  --accent-neon: #ccff00;       /* Neon Yellow/Green for vibes */
+  --accent-danger: #ef4444;     /* Red */
+  --accent-warning: #facc15;    /* Yellow */
+  --accent-success: #10b981;    /* Green */
+  
+  --surface-dark: #181b21;      /* Slightly lighter than bg */
+  --surface-light: #272a30;
+  --border-color: #3f3f46;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  background-image: radial-gradient(var(--border-color) 1px, transparent 1px);
+  background-size: 24px 24px;
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Base utility classes for retro-minimalist styling */
+.neo-box {
+  background-color: var(--surface-dark);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.5); /* Retro drop shadow */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neo-box:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 0.7);
+}
+
+.neo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background-color: var(--accent-neon);
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 4px 4px 0px 0px rgba(255, 255, 255, 0.2);
+  transition: all 0.2s ease;
+}
+
+.neo-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px rgba(255, 255, 255, 0.2);
+}
+
+.neo-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: var(--surface-light);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  border-radius: 4px;
+  font-family: var(--font-body);
+  transition: border-color 0.2s;
+}
+
+.neo-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
