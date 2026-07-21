@@ -1,20 +1,140 @@
-<<<<<<< HEAD
-# React + Vite
+```markdown
+# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Expense Tracker** web application built with **React** and **Vite** that helps users manage their daily finances by recording income and expenses, monitoring their balance, and organizing transactions in an intuitive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Add new income and expense transactions
+- View all recorded transactions
+- Automatically calculate:
+  - Total Balance
+  - Total Income
+  - Total Expenses
+- Clean and responsive user interface
+- Fast performance powered by React and Vite
+- Easy-to-use design with real-time updates
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Expense-Tracker
->>>>>>> 2db941818ccc16277740d50871a4c1e55a184775
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Styling:** CSS
+- **Language:** JavaScript (ES6+)
+
+---
+
+## Project Structure
+
+```
+
+Expense-Tracker/
+│── public/
+│── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+│── package.json
+│── vite.config.js
+│── README.md
+
+````
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Saikanth009/Expense-Tracker.git
+````
+
+Navigate to the project folder:
+
+```bash
+cd Expense-Tracker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+---
+
+## Learning Outcomes
+
+This project helped strengthen knowledge of:
+
+* React Components
+* State Management
+* Event Handling
+* Conditional Rendering
+* Modern JavaScript (ES6+)
+* Responsive UI Design
+* Project Structure using Vite
+
+---
+
+## Future Improvements
+
+* User authentication
+* Expense categories
+* Monthly and yearly reports
+* Data visualization using charts
+* Search and filter transactions
+* Dark mode
+* Local Storage / Database integration
+* Export transactions as PDF or CSV
+
+---
+
+## Author
+
+**Saikanth**
+
+GitHub: https://github.com/Saikanth009
+
+---
+
+## License
+
+This project is intended for learning and portfolio purposes.
+
+```
+```
